@@ -29,7 +29,7 @@ Les laboratoires permettent de travailler sur les protocoles de routage, les mé
 
 ### 1. Lab CCNA 1 — Réseau local segmenté
 
-\<badge color="success">LAN & VLAN\</badge>
+<img src="https://img.shields.io/badge/LAN-VLAN-orange?style=for-the-badge" alt="LAN & VLAN">
 
 **Objectif :** concevoir un réseau local d'entreprise sécurisé, organisé en plusieurs VLAN afin de séparer les différents départements.
 
@@ -60,7 +60,7 @@ Les laboratoires permettent de travailler sur les protocoles de routage, les mé
 
 ### 2. Lab CCNA 2 — Réseau multi-sites sécurisé
 
-\<badge color="success">WAN & Network Security\</badge>
+<img src="https://img.shields.io/badge/WAN-Network%20Security-blue?style=for-the-badge" alt="WAN & Network Security">
 
 **Objectif :** interconnecter deux sites géographiques, Sfax et Tunis, à travers une infrastructure WAN en assurant la communication et le contrôle des accès.
 
@@ -97,7 +97,7 @@ Résolution d'un problème de configuration lié aux pools DHCP, notamment le co
 
 ### 3. Mini Opérateur Télécom — Interconnexion BGP
 
-\<badge color="success">BGP & ISP Simulation\</badge>
+<img src="https://img.shields.io/badge/BGP-ISP%20Simulation-success?style=for-the-badge" alt="BGP & ISP Simulation">
 
 **Objectif :** simuler un environnement opérateur télécom composé de deux fournisseurs d'accès Internet concurrents, représentés par Orange et Ooredoo, interconnectés à travers le protocole BGP.
 
