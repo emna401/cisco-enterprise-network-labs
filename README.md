@@ -4,8 +4,13 @@
 >
 > Ce projet met en pratique le routage dynamique, la segmentation réseau, la sécurité des équipements, les services d'infrastructure et l'interconnexion entre systèmes autonomes.
 
-\<p align="center">   ![Cisco]\([https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white))   ![Packet Tracer]\([https://img.shields.io/badge/Packet%20Tracer-00979D?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Packet%20Tracer-00979D?style=for-the-badge\&logo=cisco\&logoColor=white))   ![Networking]\([https://img.shields.io/badge/Network-CCNA-blue?style=for-the-badge](https://img.shields.io/badge/Network-CCNA-blue?style=for-the-badge)) \</p>
+## 🛠️ Technologies
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco">
+  <img src="https://img.shields.io/badge/Packet%20Tracer-00979D?style=for-the-badge&logo=cisco&logoColor=white" alt="Packet Tracer">
+  <img src="https://img.shields.io/badge/Network-CCNA-blue?style=for-the-badge" alt="Networking">
+</p>
 ---
 
 ## 📌 Présentation du projet
@@ -450,6 +455,6 @@ Les topologies ne représentent pas une infrastructure de production réelle et 
 
 ---
 
-\<p align="center">
-&#x20; \<strong>🌐 Designing, Configuring and Securing Enterprise Network Infrastructures\</strong>
-\</p>
+<p align="center">
+  <strong>🌐 Designing, Configuring and Securing Enterprise Network Infrastructures</strong>
+</p>
