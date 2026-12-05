@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Packet%20Tracer-00979D?style=for-the-badge&logo=cisco&logoColor=white" alt="Packet Tracer">
   <img src="https://img.shields.io/badge/Network-CCNA-blue?style=for-the-badge" alt="Networking">
 </p>
----
+
 
 ## 📌 Présentation du projet
 
@@ -397,7 +397,6 @@ cisco-enterprise-network-labs/
     └── telecom_bgp.png
 ```
 
-*Cette structure est indicative : adapte les noms aux fichiers réellement présents dans ton dépôt.*
 
 ## 📥 Utilisation
 
