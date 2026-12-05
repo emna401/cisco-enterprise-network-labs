@@ -283,7 +283,6 @@ show access-lists
 show ip interface
 ```
 
-*L'ACL doit être appliquée sur l'interface et dans le sens adaptés à la topologie.*
 
 ### 6. NAT Overload (PAT)
 
@@ -343,7 +342,6 @@ Les scénarios suivants permettent de vérifier le fonctionnement des trois infr
 | Télécom     | Vérification des routes           | Préfixes attendus reçus et annoncés               |
 | Télécom     | Coupure d'un lien                 | Convergence OSPF observée en moins de 30 secondes |
 
-**Remarque :** les résultats présentés correspondent aux tests déclarés pour ces laboratoires. Les fichiers de simulation et les captures d'écran permettent de les documenter et de les vérifier.
 
 ## 🔧 Dépannage et vérification
 
@@ -361,41 +359,6 @@ Commandes utiles pour diagnostiquer les problèmes réseau :
 | DHCP             | `show ip dhcp binding`     |
 | Interfaces       | `show ip interface brief`  |
 | Configuration    | `show running-config`      |
-
-## 📂 Structure du dépôt
-
-```text
-cisco-enterprise-network-labs/
-│
-├── README.md
-│
-├── CCNA1_VLANs_OSPF.pkt
-│   └── Topologie du réseau local segmenté
-│
-├── CCNA2_WAN_ACLs_NAT.pkt
-│   └── Topologie du réseau multi-sites
-│
-├── Mini_Operator_BGP_Redundancy.pkt
-│   └── Topologie du mini-opérateur télécom
-│
-├── configs/
-│   ├── R1_SFAX.cfg
-│   ├── R4_ORANGE_BGP.cfg
-│   └── ...
-│
-├── docs/
-│   ├── CCNA1_Report.pdf
-│   ├── CCNA2_Report.pdf
-│   └── Telecom_Report.pdf
-│
-└── screenshots/
-    ├── ccna1_topology.png
-    ├── ccna1_vlan.png
-    ├── ccna2_topology.png
-    ├── ccna2_ospf.png
-    ├── telecom_topology.png
-    └── telecom_bgp.png
-```
 
 
 ## 📥 Utilisation
@@ -415,9 +378,8 @@ cd cisco-enterprise-network-labs
 
 4. Ouvrir le fichier `.pkt` correspondant au laboratoire souhaité.
 5. Examiner les équipements et les connexions.
-6. Consulter les configurations dans `configs/`.
-7. Exécuter les commandes de vérification.
-8. Reproduire les scénarios de test.
+6. Exécuter les commandes de vérification.
+7. Reproduire les scénarios de test.
 
 ## 📚 Compétences développées
 
